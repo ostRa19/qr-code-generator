@@ -1,0 +1,17 @@
+body {
+  font-family: system-ui, sans-serif;
+  padding: 16px;
+}
+
+input {
+  width: 320px;
+  max-width: 100%;
+  padding: 10px;
+}
+
+img {
+  display: block;
+  margin-top: 12px;
+  width: 220px;
+  height: 220px;
+}
